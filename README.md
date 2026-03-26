@@ -23,7 +23,7 @@ API Gateway :3000
 
 ## Levantar el servicio
 ```bash
-git clone <url-del-repo>
+git clone https://github.com/willy9461/auth-service.git
 cd auth-service
 cp .env.example .env
 docker compose up --build
